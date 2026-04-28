@@ -94,7 +94,6 @@ def step_genesis(wave: np.ndarray):
 
 ## References
 
-- Mallarapu, S. & Bayat, A. (2026). *EmoEcho: Wave-Based Affective Simulation for Humanoid Robots.* Northeastern University MS Project.
 - Mohammad, S. & Turney, P. (2013). NRC Emotion Lexicon. *Computational Intelligence*, 29(3).
 - Bradley, M. & Lang, P. (1999). ANEW. Technical Report C-1, University of Florida.
 - Devlin, J. et al. (2019). BERT. *Proc. NAACL*.
